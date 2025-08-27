@@ -7,11 +7,15 @@
     */
 
     //ENTRADA
-
+    const n1 = Number(prompt("Me dê um número: "));
+    const n2 = Number(prompt("Me dê outro número: "));
+    const n3 = Number(prompt("Me dê outro número: "));
+    const decrescente = [n1, n2, n3];
 
     //PROCESSAMENTO
-
+    decrescente.sort((a,b)=> b-a);
 
     //SAÍDA
+    document.write(`A ordem decrescente dos números é: ${decrescente.join(" - ")}`);
 
 </script>

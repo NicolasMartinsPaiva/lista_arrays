@@ -7,11 +7,23 @@
     */
 
     //ENTRADA
+    const num = Number(prompt("Me dê um número: "));
+    const num2 = Number(prompt("Me dê outro número: "));
 
+    const numeros = [];
 
     //PROCESSAMENTO
-
+    if (num > num2) {
+        numeros.push(num2);
+        numeros.push(num);
+    } else if (num2 > num) {
+        numeros.push(num);
+        numeros.push(num2);
+    } else {
+        numeros.push(num);
+        numeros.push(num);
+    }
 
     //SAÍDA
-
+    document.write(`A oredem crescente dos números é: ${numeros.join(" - ")}`);
 </script>
